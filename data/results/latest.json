@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timezone": "Asia/Seoul",
-  "generated_at": "2026-12-06T06:00:00+09:00",
+  "generated_at": "2026-12-07T06:00:00+09:00",
   "summary": {
     "question_count": 8,
     "vocabulary_count": 12,
@@ -10,20 +10,20 @@
   "questions": [
     {
       "part": "Part 5",
-      "skill": "conjunctions",
-      "prompt": "The seminar was postponed ___ the speaker had a scheduling conflict.",
+      "skill": "phrasal verbs",
+      "prompt": "Please ___ the attached invoice before forwarding it to the finance department.",
       "choices": {
-        "A": "because",
-        "B": "although",
-        "C": "unless",
-        "D": "so that"
+        "A": "look up",
+        "B": "look over",
+        "C": "look after",
+        "D": "look into"
       },
-      "answer": "A",
-      "explanation": "The second clause gives the reason for the postponement.",
+      "answer": "B",
+      "explanation": "'Look over' means to review or inspect something briefly.",
       "focus": [
-        "postpone",
-        "speaker",
-        "scheduling conflict"
+        "invoice",
+        "forward",
+        "finance department"
       ],
       "number": 1
     },
@@ -48,58 +48,58 @@
     },
     {
       "part": "Part 5",
-      "skill": "vocabulary",
-      "prompt": "The company will ___ a new training program for all supervisors next month.",
+      "skill": "subject-verb agreement",
+      "prompt": "The list of approved vendors ___ updated every quarter.",
       "choices": {
-        "A": "launch",
-        "B": "depart",
-        "C": "observe",
-        "D": "retain"
+        "A": "are",
+        "B": "were",
+        "C": "is",
+        "D": "have been"
       },
-      "answer": "A",
-      "explanation": "'Launch' means to start or introduce a new program or product.",
+      "answer": "C",
+      "explanation": "The subject is singular: 'the list', not 'vendors'.",
       "focus": [
-        "training program",
-        "supervisor",
-        "launch"
+        "vendor",
+        "approved",
+        "quarter"
       ],
       "number": 3
     },
     {
       "part": "Part 5",
-      "skill": "articles",
-      "prompt": "The warehouse manager ordered ___ additional scanner for the shipping desk.",
+      "skill": "tense",
+      "prompt": "By the time the client arrives, the proposal ___ by the design team.",
       "choices": {
-        "A": "a",
-        "B": "an",
-        "C": "the",
-        "D": "no article"
+        "A": "completed",
+        "B": "will have been completed",
+        "C": "has completed",
+        "D": "completing"
       },
       "answer": "B",
-      "explanation": "'Additional' starts with a vowel sound, so 'an' is used before it.",
+      "explanation": "Future perfect passive fits an action completed before a future time.",
       "focus": [
-        "warehouse",
-        "scanner",
-        "shipping desk"
+        "proposal",
+        "client",
+        "design team"
       ],
       "number": 4
     },
     {
-      "part": "Part 5",
-      "skill": "word form",
-      "prompt": "The new software update will be installed ___ after the office closes.",
+      "part": "Part 7",
+      "skill": "inference",
+      "prompt": "Notice: The 3 P.M. product demonstration has been moved from Room 204 to the main auditorium because attendance is higher than expected. What can be inferred?",
       "choices": {
-        "A": "automatic",
-        "B": "automate",
-        "C": "automatically",
-        "D": "automation"
+        "A": "The demonstration was canceled.",
+        "B": "More people plan to attend than originally anticipated.",
+        "C": "Room 204 is being renovated.",
+        "D": "The event will begin earlier."
       },
-      "answer": "C",
-      "explanation": "An adverb is needed to modify the verb phrase 'will be installed'.",
+      "answer": "B",
+      "explanation": "The room changed because expected attendance increased.",
       "focus": [
-        "software update",
-        "install",
-        "office closes"
+        "demonstration",
+        "auditorium",
+        "attendance"
       ],
       "number": 5
     },
@@ -123,69 +123,49 @@
       "number": 6
     },
     {
-      "part": "Part 6",
-      "skill": "sentence insertion",
-      "prompt": "Memo: We have updated the visitor policy. Employees must register guests at least 24 hours before arrival. ___ Security badges will be prepared in advance.",
+      "part": "Part 5",
+      "skill": "vocabulary",
+      "prompt": "The company will ___ a new training program for all supervisors next month.",
       "choices": {
-        "A": "This will allow reception staff to confirm each appointment.",
-        "B": "The cafeteria will be closed during renovations.",
-        "C": "Several employees requested new parking spaces.",
-        "D": "The invoice was sent last week."
+        "A": "launch",
+        "B": "depart",
+        "C": "observe",
+        "D": "retain"
       },
       "answer": "A",
-      "explanation": "Choice A connects visitor registration with reception and security preparation.",
+      "explanation": "'Launch' means to start or introduce a new program or product.",
       "focus": [
-        "visitor policy",
-        "register",
-        "security badge"
+        "training program",
+        "supervisor",
+        "launch"
       ],
       "number": 7
     },
     {
       "part": "Part 5",
-      "skill": "tense",
-      "prompt": "By the time the client arrives, the proposal ___ by the design team.",
+      "skill": "word form",
+      "prompt": "The new software update will be installed ___ after the office closes.",
       "choices": {
-        "A": "completed",
-        "B": "will have been completed",
-        "C": "has completed",
-        "D": "completing"
+        "A": "automatic",
+        "B": "automate",
+        "C": "automatically",
+        "D": "automation"
       },
-      "answer": "B",
-      "explanation": "Future perfect passive fits an action completed before a future time.",
+      "answer": "C",
+      "explanation": "An adverb is needed to modify the verb phrase 'will be installed'.",
       "focus": [
-        "proposal",
-        "client",
-        "design team"
+        "software update",
+        "install",
+        "office closes"
       ],
       "number": 8
     }
   ],
   "vocabulary": [
     {
-      "word": "warranty",
-      "meaning": "a written guarantee",
-      "example": "The printer includes a two-year warranty."
-    },
-    {
-      "word": "audit",
-      "meaning": "a formal inspection of records",
-      "example": "The annual audit will begin on Monday."
-    },
-    {
-      "word": "negotiate",
-      "meaning": "to discuss terms and reach an agreement",
-      "example": "The vendor negotiated a lower delivery fee."
-    },
-    {
-      "word": "procurement",
-      "meaning": "the process of obtaining supplies",
-      "example": "Procurement approved the equipment purchase."
-    },
-    {
-      "word": "shipment",
-      "meaning": "goods sent for delivery",
-      "example": "The shipment arrived ahead of schedule."
+      "word": "amend",
+      "meaning": "to change or correct a document",
+      "example": "The contract was amended after legal review."
     },
     {
       "word": "allocate",
@@ -198,14 +178,29 @@
       "example": "Supervisors should delegate routine tasks."
     },
     {
-      "word": "mandatory",
-      "meaning": "required",
-      "example": "Attendance at the safety briefing is mandatory."
+      "word": "specification",
+      "meaning": "a detailed requirement",
+      "example": "The device meets all technical specifications."
     },
     {
-      "word": "relocate",
-      "meaning": "to move to another place",
-      "example": "The branch office will relocate in July."
+      "word": "inventory",
+      "meaning": "goods held in stock",
+      "example": "The warehouse inventory is checked weekly."
+    },
+    {
+      "word": "overdue",
+      "meaning": "late or past the deadline",
+      "example": "Several payments are now overdue."
+    },
+    {
+      "word": "courier",
+      "meaning": "a delivery service or person",
+      "example": "The documents were sent by courier."
+    },
+    {
+      "word": "procurement",
+      "meaning": "the process of obtaining supplies",
+      "example": "Procurement approved the equipment purchase."
     },
     {
       "word": "compliance",
@@ -213,14 +208,19 @@
       "example": "The policy ensures compliance with safety regulations."
     },
     {
-      "word": "amend",
-      "meaning": "to change or correct a document",
-      "example": "The contract was amended after legal review."
+      "word": "mandatory",
+      "meaning": "required",
+      "example": "Attendance at the safety briefing is mandatory."
     },
     {
-      "word": "renewal",
-      "meaning": "an extension of a contract or license",
-      "example": "The license renewal is due next week."
+      "word": "negotiate",
+      "meaning": "to discuss terms and reach an agreement",
+      "example": "The vendor negotiated a lower delivery fee."
+    },
+    {
+      "word": "shortage",
+      "meaning": "a lack of something needed",
+      "example": "A supply shortage delayed production."
     }
   ]
 }
