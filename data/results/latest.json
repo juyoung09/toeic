@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "timezone": "Asia/Seoul",
-  "generated_at": "2026-12-10T06:00:00+09:00",
+  "generated_at": "2026-12-11T06:00:00+09:00",
   "summary": {
     "question_count": 8,
     "vocabulary_count": 12,
@@ -10,20 +10,20 @@
   "questions": [
     {
       "part": "Part 5",
-      "skill": "prepositions",
-      "prompt": "The accounting team asked employees ___ all travel receipts by Friday.",
+      "skill": "vocabulary",
+      "prompt": "The company will ___ a new training program for all supervisors next month.",
       "choices": {
-        "A": "for",
-        "B": "to",
-        "C": "about",
-        "D": "with"
+        "A": "launch",
+        "B": "depart",
+        "C": "observe",
+        "D": "retain"
       },
-      "answer": "B",
-      "explanation": "ask + someone + to do something is the correct structure.",
+      "answer": "A",
+      "explanation": "'Launch' means to start or introduce a new program or product.",
       "focus": [
-        "receipt",
-        "travel expense",
-        "deadline"
+        "training program",
+        "supervisor",
+        "launch"
       ],
       "number": 1
     },
@@ -47,21 +47,21 @@
       "number": 2
     },
     {
-      "part": "Part 5",
-      "skill": "conjunctions",
-      "prompt": "The seminar was postponed ___ the speaker had a scheduling conflict.",
+      "part": "Part 7",
+      "skill": "inference",
+      "prompt": "Notice: The 3 P.M. product demonstration has been moved from Room 204 to the main auditorium because attendance is higher than expected. What can be inferred?",
       "choices": {
-        "A": "because",
-        "B": "although",
-        "C": "unless",
-        "D": "so that"
+        "A": "The demonstration was canceled.",
+        "B": "More people plan to attend than originally anticipated.",
+        "C": "Room 204 is being renovated.",
+        "D": "The event will begin earlier."
       },
-      "answer": "A",
-      "explanation": "The second clause gives the reason for the postponement.",
+      "answer": "B",
+      "explanation": "The room changed because expected attendance increased.",
       "focus": [
-        "postpone",
-        "speaker",
-        "scheduling conflict"
+        "demonstration",
+        "auditorium",
+        "attendance"
       ],
       "number": 3
     },
@@ -86,63 +86,6 @@
     },
     {
       "part": "Part 5",
-      "skill": "phrasal verbs",
-      "prompt": "Please ___ the attached invoice before forwarding it to the finance department.",
-      "choices": {
-        "A": "look up",
-        "B": "look over",
-        "C": "look after",
-        "D": "look into"
-      },
-      "answer": "B",
-      "explanation": "'Look over' means to review or inspect something briefly.",
-      "focus": [
-        "invoice",
-        "forward",
-        "finance department"
-      ],
-      "number": 5
-    },
-    {
-      "part": "Part 5",
-      "skill": "vocabulary",
-      "prompt": "The company will ___ a new training program for all supervisors next month.",
-      "choices": {
-        "A": "launch",
-        "B": "depart",
-        "C": "observe",
-        "D": "retain"
-      },
-      "answer": "A",
-      "explanation": "'Launch' means to start or introduce a new program or product.",
-      "focus": [
-        "training program",
-        "supervisor",
-        "launch"
-      ],
-      "number": 6
-    },
-    {
-      "part": "Part 6",
-      "skill": "sentence insertion",
-      "prompt": "Memo: We have updated the visitor policy. Employees must register guests at least 24 hours before arrival. ___ Security badges will be prepared in advance.",
-      "choices": {
-        "A": "This will allow reception staff to confirm each appointment.",
-        "B": "The cafeteria will be closed during renovations.",
-        "C": "Several employees requested new parking spaces.",
-        "D": "The invoice was sent last week."
-      },
-      "answer": "A",
-      "explanation": "Choice A connects visitor registration with reception and security preparation.",
-      "focus": [
-        "visitor policy",
-        "register",
-        "security badge"
-      ],
-      "number": 7
-    },
-    {
-      "part": "Part 5",
       "skill": "word form",
       "prompt": "The new software update will be installed ___ after the office closes.",
       "choices": {
@@ -158,29 +101,76 @@
         "install",
         "office closes"
       ],
+      "number": 5
+    },
+    {
+      "part": "Part 5",
+      "skill": "subject-verb agreement",
+      "prompt": "The list of approved vendors ___ updated every quarter.",
+      "choices": {
+        "A": "are",
+        "B": "were",
+        "C": "is",
+        "D": "have been"
+      },
+      "answer": "C",
+      "explanation": "The subject is singular: 'the list', not 'vendors'.",
+      "focus": [
+        "vendor",
+        "approved",
+        "quarter"
+      ],
+      "number": 6
+    },
+    {
+      "part": "Part 5",
+      "skill": "phrasal verbs",
+      "prompt": "Please ___ the attached invoice before forwarding it to the finance department.",
+      "choices": {
+        "A": "look up",
+        "B": "look over",
+        "C": "look after",
+        "D": "look into"
+      },
+      "answer": "B",
+      "explanation": "'Look over' means to review or inspect something briefly.",
+      "focus": [
+        "invoice",
+        "forward",
+        "finance department"
+      ],
+      "number": 7
+    },
+    {
+      "part": "Part 5",
+      "skill": "comparatives",
+      "prompt": "This year's customer survey was ___ detailed than last year's version.",
+      "choices": {
+        "A": "many",
+        "B": "more",
+        "C": "most",
+        "D": "much"
+      },
+      "answer": "B",
+      "explanation": "Use 'more + adjective + than' for comparative forms of many longer adjectives.",
+      "focus": [
+        "survey",
+        "detailed",
+        "version"
+      ],
       "number": 8
     }
   ],
   "vocabulary": [
-    {
-      "word": "reimburse",
-      "meaning": "to pay someone back",
-      "example": "The company will reimburse travel expenses."
-    },
     {
       "word": "amend",
       "meaning": "to change or correct a document",
       "example": "The contract was amended after legal review."
     },
     {
-      "word": "renewal",
-      "meaning": "an extension of a contract or license",
-      "example": "The license renewal is due next week."
-    },
-    {
-      "word": "audit",
-      "meaning": "a formal inspection of records",
-      "example": "The annual audit will begin on Monday."
+      "word": "relocate",
+      "meaning": "to move to another place",
+      "example": "The branch office will relocate in July."
     },
     {
       "word": "shipment",
@@ -188,14 +178,9 @@
       "example": "The shipment arrived ahead of schedule."
     },
     {
-      "word": "inventory",
-      "meaning": "goods held in stock",
-      "example": "The warehouse inventory is checked weekly."
-    },
-    {
-      "word": "overdue",
-      "meaning": "late or past the deadline",
-      "example": "Several payments are now overdue."
+      "word": "shortage",
+      "meaning": "a lack of something needed",
+      "example": "A supply shortage delayed production."
     },
     {
       "word": "warranty",
@@ -203,14 +188,9 @@
       "example": "The printer includes a two-year warranty."
     },
     {
-      "word": "procurement",
-      "meaning": "the process of obtaining supplies",
-      "example": "Procurement approved the equipment purchase."
-    },
-    {
-      "word": "dispatch",
-      "meaning": "to send something to a destination",
-      "example": "The replacement parts were dispatched yesterday."
+      "word": "renewal",
+      "meaning": "an extension of a contract or license",
+      "example": "The license renewal is due next week."
     },
     {
       "word": "mandatory",
@@ -218,9 +198,29 @@
       "example": "Attendance at the safety briefing is mandatory."
     },
     {
-      "word": "compliance",
-      "meaning": "following rules or standards",
-      "example": "The policy ensures compliance with safety regulations."
+      "word": "dispatch",
+      "meaning": "to send something to a destination",
+      "example": "The replacement parts were dispatched yesterday."
+    },
+    {
+      "word": "courier",
+      "meaning": "a delivery service or person",
+      "example": "The documents were sent by courier."
+    },
+    {
+      "word": "overdue",
+      "meaning": "late or past the deadline",
+      "example": "Several payments are now overdue."
+    },
+    {
+      "word": "tentative",
+      "meaning": "not final or confirmed",
+      "example": "The meeting date is still tentative."
+    },
+    {
+      "word": "negotiate",
+      "meaning": "to discuss terms and reach an agreement",
+      "example": "The vendor negotiated a lower delivery fee."
     }
   ]
 }
