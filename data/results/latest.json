@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "generated_at": "2026-12-22T06:00:00+09:00",
+  "generated_at": "2026-12-23T06:00:00+09:00",
   "summary": {
     "question_count": 8,
     "vocabulary_count": 12,
@@ -10,39 +10,39 @@
   "questions": [
     {
       "part": "Part 5",
-      "skill": "word form",
-      "prompt": "The new software update will be installed ___ after the office closes.",
+      "skill": "prepositions",
+      "prompt": "The accounting team asked employees ___ all travel receipts by Friday.",
       "choices": {
-        "A": "automatic",
-        "B": "automate",
-        "C": "automatically",
-        "D": "automation"
+        "A": "for",
+        "B": "to",
+        "C": "about",
+        "D": "with"
       },
-      "answer": "C",
-      "explanation": "An adverb is needed to modify the verb phrase 'will be installed'.",
+      "answer": "B",
+      "explanation": "ask + someone + to do something is the correct structure.",
       "focus": [
-        "software update",
-        "install",
-        "office closes"
+        "receipt",
+        "travel expense",
+        "deadline"
       ],
       "number": 1
     },
     {
       "part": "Part 5",
-      "skill": "vocabulary",
-      "prompt": "The company will ___ a new training program for all supervisors next month.",
+      "skill": "comparatives",
+      "prompt": "This year's customer survey was ___ detailed than last year's version.",
       "choices": {
-        "A": "launch",
-        "B": "depart",
-        "C": "observe",
-        "D": "retain"
+        "A": "many",
+        "B": "more",
+        "C": "most",
+        "D": "much"
       },
-      "answer": "A",
-      "explanation": "'Launch' means to start or introduce a new program or product.",
+      "answer": "B",
+      "explanation": "Use 'more + adjective + than' for comparative forms of many longer adjectives.",
       "focus": [
-        "training program",
-        "supervisor",
-        "launch"
+        "survey",
+        "detailed",
+        "version"
       ],
       "number": 2
     },
@@ -66,21 +66,21 @@
       "number": 3
     },
     {
-      "part": "Part 5",
-      "skill": "prepositions",
-      "prompt": "The accounting team asked employees ___ all travel receipts by Friday.",
+      "part": "Part 7",
+      "skill": "inference",
+      "prompt": "Notice: The 3 P.M. product demonstration has been moved from Room 204 to the main auditorium because attendance is higher than expected. What can be inferred?",
       "choices": {
-        "A": "for",
-        "B": "to",
-        "C": "about",
-        "D": "with"
+        "A": "The demonstration was canceled.",
+        "B": "More people plan to attend than originally anticipated.",
+        "C": "Room 204 is being renovated.",
+        "D": "The event will begin earlier."
       },
       "answer": "B",
-      "explanation": "ask + someone + to do something is the correct structure.",
+      "explanation": "The room changed because expected attendance increased.",
       "focus": [
-        "receipt",
-        "travel expense",
-        "deadline"
+        "demonstration",
+        "auditorium",
+        "attendance"
       ],
       "number": 4
     },
@@ -123,59 +123,49 @@
       "number": 6
     },
     {
-      "part": "Part 6",
-      "skill": "sentence insertion",
-      "prompt": "Memo: We have updated the visitor policy. Employees must register guests at least 24 hours before arrival. ___ Security badges will be prepared in advance.",
+      "part": "Part 5",
+      "skill": "tense",
+      "prompt": "By the time the client arrives, the proposal ___ by the design team.",
       "choices": {
-        "A": "This will allow reception staff to confirm each appointment.",
-        "B": "The cafeteria will be closed during renovations.",
-        "C": "Several employees requested new parking spaces.",
-        "D": "The invoice was sent last week."
+        "A": "completed",
+        "B": "will have been completed",
+        "C": "has completed",
+        "D": "completing"
       },
-      "answer": "A",
-      "explanation": "Choice A connects visitor registration with reception and security preparation.",
+      "answer": "B",
+      "explanation": "Future perfect passive fits an action completed before a future time.",
       "focus": [
-        "visitor policy",
-        "register",
-        "security badge"
+        "proposal",
+        "client",
+        "design team"
       ],
       "number": 7
     },
     {
       "part": "Part 5",
-      "skill": "comparatives",
-      "prompt": "This year's customer survey was ___ detailed than last year's version.",
+      "skill": "conjunctions",
+      "prompt": "The seminar was postponed ___ the speaker had a scheduling conflict.",
       "choices": {
-        "A": "many",
-        "B": "more",
-        "C": "most",
-        "D": "much"
+        "A": "because",
+        "B": "although",
+        "C": "unless",
+        "D": "so that"
       },
-      "answer": "B",
-      "explanation": "Use 'more + adjective + than' for comparative forms of many longer adjectives.",
+      "answer": "A",
+      "explanation": "The second clause gives the reason for the postponement.",
       "focus": [
-        "survey",
-        "detailed",
-        "version"
+        "postpone",
+        "speaker",
+        "scheduling conflict"
       ],
       "number": 8
     }
   ],
   "vocabulary": [
     {
-      "word": "warranty",
-      "meaning": "a written guarantee",
-      "example": "The printer includes a two-year warranty."
-    },
-    {
-      "word": "allocate",
-      "meaning": "to assign or set aside resources",
-      "example": "The manager allocated more staff to the urgent project."
-    },
-    {
-      "word": "shipment",
-      "meaning": "goods sent for delivery",
-      "example": "The shipment arrived ahead of schedule."
+      "word": "overdue",
+      "meaning": "late or past the deadline",
+      "example": "Several payments are now overdue."
     },
     {
       "word": "shortage",
@@ -183,34 +173,19 @@
       "example": "A supply shortage delayed production."
     },
     {
-      "word": "specification",
-      "meaning": "a detailed requirement",
-      "example": "The device meets all technical specifications."
-    },
-    {
-      "word": "audit",
-      "meaning": "a formal inspection of records",
-      "example": "The annual audit will begin on Monday."
-    },
-    {
       "word": "mandatory",
       "meaning": "required",
       "example": "Attendance at the safety briefing is mandatory."
     },
     {
-      "word": "compliance",
-      "meaning": "following rules or standards",
-      "example": "The policy ensures compliance with safety regulations."
+      "word": "allocate",
+      "meaning": "to assign or set aside resources",
+      "example": "The manager allocated more staff to the urgent project."
     },
     {
-      "word": "tentative",
-      "meaning": "not final or confirmed",
-      "example": "The meeting date is still tentative."
-    },
-    {
-      "word": "dispatch",
-      "meaning": "to send something to a destination",
-      "example": "The replacement parts were dispatched yesterday."
+      "word": "delegate",
+      "meaning": "to assign a task to another person",
+      "example": "Supervisors should delegate routine tasks."
     },
     {
       "word": "inventory",
@@ -218,9 +193,34 @@
       "example": "The warehouse inventory is checked weekly."
     },
     {
-      "word": "reimburse",
-      "meaning": "to pay someone back",
-      "example": "The company will reimburse travel expenses."
+      "word": "relocate",
+      "meaning": "to move to another place",
+      "example": "The branch office will relocate in July."
+    },
+    {
+      "word": "amend",
+      "meaning": "to change or correct a document",
+      "example": "The contract was amended after legal review."
+    },
+    {
+      "word": "compliance",
+      "meaning": "following rules or standards",
+      "example": "The policy ensures compliance with safety regulations."
+    },
+    {
+      "word": "shipment",
+      "meaning": "goods sent for delivery",
+      "example": "The shipment arrived ahead of schedule."
+    },
+    {
+      "word": "specification",
+      "meaning": "a detailed requirement",
+      "example": "The device meets all technical specifications."
+    },
+    {
+      "word": "courier",
+      "meaning": "a delivery service or person",
+      "example": "The documents were sent by courier."
     }
   ]
 }
